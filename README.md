@@ -20,14 +20,11 @@ Skills
 
 Projects
 
-Restaurant Landing Page
-Responsive restaurant website using HTML and CSS.
+Restaurant Landing Page| Responsive restaurant website using HTML and CSS.
 
-To-Do List App
-Task manager built with JavaScript.
+To-Do List App| Task manager built with JavaScript.
 
-Portfolio Website
-Personal portfolio showcasing skills and projects.
+Portfolio Website| Personal portfolio showcasing skills and projects.
 
 Contact
 
