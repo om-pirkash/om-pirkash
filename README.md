@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Om Pirkash 👋
 
-<!--
-**om-pirkash/om-pirkash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+🎓 3rd Year IT Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Frontend Developer
+
+🚀 Learning HTML, CSS and JavaScript
+
+🌱 Looking for Internship Opportunities
+
+Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+
+Projects
+
+Restaurant Landing Page
+Responsive restaurant website using HTML and CSS.
+
+To-Do List App
+Task manager built with JavaScript.
+
+Portfolio Website
+Personal portfolio showcasing skills and projects.
+
+Contact
+
+📧 ompirkash62325@gmail.com
